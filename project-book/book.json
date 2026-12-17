@@ -1,0 +1,7 @@
+{
+  "conventionVersion": 1,
+  "name": "SDK examples",
+  "slug": "mopay-sdks-examples",
+  "integrationBranch": "main",
+  "productionBranch": "main"
+}
