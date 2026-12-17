@@ -28,6 +28,7 @@ Before meaningful work, read [README](README.md), [OVERVIEW](OVERVIEW.md) and th
 
 ## Rules for this repository
 
+- **Announcing a release.** Members are told about a release only when the book has `releases/vX.Y.Z.md` with `announce: true` (format in [the shared conventions](https://github.com/mopay-org/platform/blob/staging/project-book/CONVENTIONS.md#releases)). The platform then emails everyone who can read this book, once, so add that file only for a release members should hear about, and write its `description` for them. Without that file nothing is announced.
 - This repository is public. Treat everything you write here, including the book, as published.
 - Examples use placeholders only. No real keys, no `.env` files, no internal infrastructure details.
 - When the SDK changes, update the example's dependency range and run the example by hand against a sandbox key.
